@@ -5,107 +5,112 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Open Productivity Apps — free, open-source productivity software</title>
 <meta name="description" content="Open Productivity Apps builds free, open-source alternatives to paid productivity software. Say goodbye to subscriptions.">
-<style>
-  :root {
-    --bg: #0f1115; --panel: #171a20; --text: #e6e9ee; --muted: #9ba1aa;
-    --accent: #4c8df6; --border: #262a32;
-  }
-  @media (prefers-color-scheme: light) {
-    :root { --bg: #f7f8fa; --panel: #ffffff; --text: #1d2330; --muted: #5f6672; --border: #e2e5ea; }
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    background: var(--bg); color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    line-height: 1.6;
-  }
-  .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
-  header { padding: 96px 0 64px; text-align: center; }
-  .logo {
-    width: 64px; height: 64px; border-radius: 16px; background: var(--accent);
-    color: #fff; font-size: 30px; font-weight: 800; display: inline-flex;
-    align-items: center; justify-content: center; margin-bottom: 20px;
-  }
-  h1 { font-size: 40px; letter-spacing: -0.02em; }
-  .tagline { font-size: 19px; color: var(--muted); max-width: 620px; margin: 14px auto 0; }
-  .section-title { font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 48px 0 16px; }
-  .apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-  .card {
-    background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
-    padding: 26px; display: flex; flex-direction: column; gap: 10px;
-  }
-  .card .app-logo {
-    width: 44px; height: 44px; border-radius: 11px; background: linear-gradient(180deg, #ef5350, #c62828);
-    color: #fff; font-weight: 800; font-size: 21px; display: flex; align-items: center; justify-content: center;
-  }
-  .card h2 { font-size: 20px; }
-  .card p { color: var(--muted); font-size: 14.5px; flex: 1; }
-  .card .links { display: flex; gap: 12px; flex-wrap: wrap; }
-  a.btn {
-    display: inline-block; padding: 8px 16px; border-radius: 8px; text-decoration: none;
-    font-size: 14px; font-weight: 600; background: var(--accent); color: #fff;
-  }
-  a.btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
-  .soon { opacity: 0.65; }
-  .soon .badge {
-    align-self: flex-start; font-size: 11px; font-weight: 700; letter-spacing: 0.06em;
-    text-transform: uppercase; color: var(--muted); border: 1px solid var(--border);
-    border-radius: 999px; padding: 2px 10px;
-  }
-  .principles { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
-  .principles .card h3 { font-size: 16px; }
-  footer { margin: 72px 0 40px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13.5px; text-align: center; }
-  footer a { color: var(--accent); text-decoration: none; }
-</style>
+<link rel="canonical" href="https://open-productivity-apps.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Open Productivity Apps">
+<meta property="og:title" content="Open Productivity Apps">
+<meta property="og:description" content="Free, open-source alternatives to paid productivity software. No subscriptions, no accounts, no telemetry.">
+<meta property="og:url" content="https://open-productivity-apps.github.io/">
+<meta name="theme-color" content="#121316">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<script>(function(){var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Geist+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div class="logo" role="img" aria-label="Open Productivity Apps">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="3" y="3" width="7.5" height="7.5" rx="2"/>
-          <rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/>
-          <rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/>
-          <path d="M17.25 13.7v7.1M13.7 17.25h7.1"/>
-        </svg>
-      </div>
-      <h1>Open Productivity Apps</h1>
-      <p class="tagline">Free, open-source alternatives to paid productivity software.
-      No subscriptions, no accounts, no telemetry — your files never leave your machine.</p>
-    </header>
+  <nav class="nav" aria-label="Main">
+    <a class="nav-logo" href="./">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><rect x="3" y="3" width="7.5" height="7.5"/><rect x="13.5" y="3" width="7.5" height="7.5"/><rect x="3" y="13.5" width="7.5" height="7.5"/><path d="M17.25 13.7v7.1M13.7 17.25h7.1"/></svg></span>
+      <span class="label">Open Productivity Apps</span>
+    </a>
+    <div class="nav-links">
+      <a href="#apps">Apps</a>
+      <a href="#principles">How we build</a>
+      <a href="https://github.com/Open-Productivity-Apps">GitHub</a>
+    </div>
+    <button class="theme-toggle" type="button" data-mode="system" aria-label="Theme">
+      <svg class="i-system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17Z" fill="currentColor"/></svg>
+      <svg class="i-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="i-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+    </button>
+  </nav>
 
-    <div class="section-title">Apps</div>
-    <div class="apps">
-      <div class="card">
-        <div class="app-logo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg></div>
-        <h2>TelosPDF</h2>
-        <p>An open-source PDF workstation — view, edit, organize, fill &amp; sign, mark up,
-        redact, OCR, compare, convert, protect, and compress PDFs. Say goodbye to paid PDF
-        software with easy to learn User Interface!</p>
-        <div class="links">
-          <a class="btn" href="/TelosPDF/">Learn more</a>
-          <a class="btn ghost" href="https://github.com/Open-Productivity-Apps/TelosPDF/releases">Download</a>
-          <a class="btn ghost" href="https://github.com/Open-Productivity-Apps/TelosPDF">GitHub</a>
+  <main>
+    <section class="container">
+      <div class="hud first"><span><b>00</b> / Open Productivity Apps</span><span>Free · Open source · Offline</span></div>
+      <div class="hero">
+        <span class="mark xl" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="square"><rect x="3" y="3" width="7.5" height="7.5"/><rect x="13.5" y="3" width="7.5" height="7.5"/><rect x="3" y="13.5" width="7.5" height="7.5"/><path d="M17.25 13.7v7.1M13.7 17.25h7.1"/></svg></span>
+        <h1 class="display">Open Productivity <em>Apps.</em></h1>
+        <p class="lead">Free, open-source alternatives to paid productivity software.
+        No subscriptions, no accounts, no telemetry — your files never leave your machine.</p>
+        <div class="cta">
+          <a class="btn btn-accent" href="#apps">See the apps</a>
+          <a class="btn" href="https://github.com/Open-Productivity-Apps">GitHub</a>
         </div>
       </div>
-      <div class="card soon">
-        <span class="badge">In planning</span>
-        <h2>More to come</h2>
-        <p>The next paid-software category is being scouted. Have a suggestion?
-        Open an issue on any of our repos.</p>
+    </section>
+
+    <section class="container" id="apps">
+      <div class="hud"><span><b>01</b> / Apps</span><span>Say goodbye to subscriptions</span></div>
+      <div class="intro">
+        <h2 class="display-2">Paid software, <em>made free.</em></h2>
+        <p class="lead">Each app takes on a category people pay for every month, and gives it away under the MIT licence.</p>
       </div>
-    </div>
+      <div class="grid cols-3">
+        <article class="cell">
+          <div class="top">
+            <span class="mark lg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg></span>
+            <span class="tag">macOS · Windows</span>
+          </div>
+          <h3 class="big">TelosPDF</h3>
+          <p class="grow">An open-source PDF workstation — view, edit, organize, fill &amp; sign, mark up,
+          redact, OCR, compare, convert, protect, and compress PDFs. Say goodbye to paid PDF
+          software with easy to learn User Interface!</p>
+          <div class="links">
+            <a class="primary" href="TelosPDF/">Learn more</a>
+            <a href="https://github.com/Open-Productivity-Apps/TelosPDF/releases">Download</a>
+            <a href="https://github.com/Open-Productivity-Apps/TelosPDF">GitHub</a>
+          </div>
+        </article>
+        <article class="cell">
+          <div class="top">
+            <span class="mark lg mm" aria-hidden="true"><span><b>MM</b><i></i></span></span>
+            <span class="tag new">New · macOS</span>
+          </div>
+          <h3 class="big">Maintain My Mac</h3>
+          <p class="grow">A free, open-source, native macOS app that keeps your Mac clean, private and fast.
+          One scan finds junk, threats, slowdowns, unused apps and clutter. You decide what gets fixed.</p>
+          <div class="links">
+            <a class="primary" href="Maintain-My-Mac/">Learn more</a>
+            <a href="https://github.com/Open-Productivity-Apps/Maintain-My-Mac/releases">Download</a>
+            <a href="https://github.com/Open-Productivity-Apps/Maintain-My-Mac">GitHub</a>
+          </div>
+        </article>
+        <article class="cell soon">
+          <div class="top"><span class="tag">In planning</span></div>
+          <h3 class="big">More to come</h3>
+          <p class="grow">The next paid-software category is being scouted. Have a suggestion?
+          Open an issue on any of our repos.</p>
+          <div class="links"><a href="https://github.com/Open-Productivity-Apps">Our repos</a></div>
+        </article>
+      </div>
+    </section>
 
-    <div class="section-title">How we build</div>
-    <div class="principles">
-      <div class="card"><h3>Truly free</h3><p>MIT-licensed, for individuals and enterprises alike. No feature gates, no trials.</p></div>
-      <div class="card"><h3>Private by design</h3><p>Fully offline. No accounts, no telemetry, no cloud round-trips for your documents.</p></div>
-      <div class="card"><h3>No copyleft traps</h3><p>Permissive dependency licensing is enforced in CI on every build.</p></div>
-    </div>
+    <section class="container section-pad" id="principles">
+      <div class="hud" style="margin-top: clamp(3rem, 6vw, 4.5rem)"><span><b>02</b> / How we build</span><span>Three rules, every app</span></div>
+      <div class="grid cols-3">
+        <div class="cell"><span class="label">01</span><h3>Truly free</h3><p>MIT-licensed, for individuals and enterprises alike. No feature gates, no trials.</p></div>
+        <div class="cell"><span class="label">02</span><h3>Private by design</h3><p>Fully offline. No accounts, no telemetry, no cloud round-trips for your documents.</p></div>
+        <div class="cell"><span class="label">03</span><h3>No copyleft traps</h3><p>Permissive dependency licensing is enforced in CI on every build.</p></div>
+      </div>
+    </section>
+  </main>
 
-    <footer>
-      <a href="https://github.com/Open-Productivity-Apps">github.com/Open-Productivity-Apps</a>
-    </footer>
-  </div>
+  <footer class="container">
+    <div class="hud"><a href="https://github.com/Open-Productivity-Apps">github.com/Open-Productivity-Apps</a><span>MIT licensed</span></div>
+  </footer>
 </body>
 </html>

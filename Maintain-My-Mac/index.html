@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maintain My Mac — a free, open-source Mac cleaner</title>
+<meta name="description" content="A free, open-source, native macOS app that keeps your Mac clean, private and fast. One scan finds junk, threats, slowdowns, unused apps and clutter. You decide what gets fixed.">
+<link rel="canonical" href="https://open-productivity-apps.github.io/Maintain-My-Mac/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Open Productivity Apps">
+<meta property="og:title" content="Maintain My Mac — a free, open-source Mac cleaner">
+<meta property="og:description" content="One scan finds junk, threats, slowdowns, unused apps and clutter. You decide what gets fixed. Free, MIT-licensed, no accounts.">
+<meta property="og:url" content="https://open-productivity-apps.github.io/Maintain-My-Mac/">
+<meta name="theme-color" content="#121316">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<script>(function(){var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Geist+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <nav class="nav" aria-label="Main">
+    <a class="nav-logo" href="../">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><rect x="3" y="3" width="7.5" height="7.5"/><rect x="13.5" y="3" width="7.5" height="7.5"/><rect x="3" y="13.5" width="7.5" height="7.5"/><path d="M17.25 13.7v7.1M13.7 17.25h7.1"/></svg></span>
+      <span class="label">Open Productivity Apps</span>
+    </a>
+    <div class="nav-links">
+      <a href="../TelosPDF/">TelosPDF</a>
+      <a href="./" aria-current="page">Maintain My Mac</a>
+      <a href="https://github.com/Open-Productivity-Apps/Maintain-My-Mac">GitHub</a>
+    </div>
+    <button class="theme-toggle" type="button" data-mode="system" aria-label="Theme">
+      <svg class="i-system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17Z" fill="currentColor"/></svg>
+      <svg class="i-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="i-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+    </button>
+  </nav>
+
+  <main>
+    <section class="container">
+      <div class="hud first"><span><a href="../">Open Productivity Apps</a> / <b>Maintain My Mac</b></span><span>macOS 14 or later · Apple silicon and Intel</span></div>
+      <div class="hero">
+        <span class="mark xl mm" aria-hidden="true"><span><b>MM</b><i></i></span></span>
+        <h1 class="display">Maintain My <em>Mac.</em></h1>
+        <p class="lead">A free, open-source, native macOS app that keeps your Mac clean, private and fast.
+        One scan finds junk, threats, slowdowns, unused apps and clutter. You decide what gets fixed.</p>
+        <div class="cta">
+          <a class="btn btn-accent" href="https://github.com/Open-Productivity-Apps/Maintain-My-Mac/releases/latest">Download for macOS</a>
+          <a class="btn" href="https://github.com/Open-Productivity-Apps/Maintain-My-Mac">View source on GitHub</a>
+        </div>
+        <div class="meta"><span class="label">MIT licensed</span><span class="label">No accounts</span><span class="label">No telemetry</span></div>
+      </div>
+      <figure class="shot">
+        <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="screenshots/checkup-dark.webp"><img src="screenshots/checkup-light.webp" width="2504" height="1800" alt="Checkup: one card per area with what can be improved"></picture>
+      </figure>
+    </section>
+
+    <section class="container">
+      <div class="hud"><span><b>01</b> / What it does</span><span>18 tools, one window</span></div>
+      <div class="intro">
+        <h2 class="display-2">You decide what <em>gets fixed.</em></h2>
+        <p class="lead">Every module lists exactly what it found, and nothing goes until you press the button.</p>
+      </div>
+      <!-- One cell per module. Keep in step with the README's "What it does" table. -->
+      <div class="grid cols-3">
+        <div class="cell" id="checkup"><span class="label">Overview</span><h3>Checkup</h3><p>Scans every module at once and shows one card per area. Switch on what you want fixed and press Run.</p></div>
+        <div class="cell" id="battery"><span class="label">Overview</span><h3>Battery</h3><p>Condition and maximum capacity as System Settings reports them, cycle count against the battery's rating, charge, power draw, time left, temperature and charger. Lists the apps using significant energy, with care advice that follows the readings.</p></div>
+        <div class="cell" id="storage"><span class="label">Overview</span><h3>Storage</h3><p>The startup disk's SMART health, used and free space (including what macOS can purge), the drive behind it, FileVault and TRIM, every mounted volume, and everything diskutil and System Information report.</p></div>
+        <div class="cell" id="junk"><span class="label">Cleanup</span><h3>System Junk</h3><p>User caches, logs and crash reports, Xcode build products and simulators, package-manager caches, saved window state, Mail attachment copies, device firmware, backups, damaged preference files, and the Trash on every drive.</p></div>
+        <div class="cell" id="privacy"><span class="label">Protection</span><h3>Privacy</h3><p>History, cache and cookies for Safari, Chrome, Edge, Brave, Vivaldi, Opera, Arc and Firefox. Smart cleaning removes only cookies you haven't used for a while and only old history, so you stay signed in. Sites you list are always kept.</p></div>
+        <div class="cell" id="threats"><span class="label">Protection</span><h3>Threat Check</h3><p>Audits everything that starts automatically and the code signatures of your apps. Flags tampered or unsigned programs, scripts that download and run code, items posing as Apple, and leftovers of uninstalled apps.</p></div>
+        <div class="cell" id="permissions"><span class="label">Protection</span><h3>App Permissions</h3><p>Finds privacy permissions you no longer need: switched off, held by apps you haven't opened in months, or left behind by deleted apps.</p></div>
+        <div class="cell" id="maintenance"><span class="label">Speed</span><h3>Maintenance</h3><p>Flush DNS, reindex Spotlight, rebuild Launch Services, reset QuickLook, clear font caches, thin Time Machine snapshots, verify the startup disk and more. Admin tasks share one password prompt.</p></div>
+        <div class="cell" id="login"><span class="label">Speed</span><h3>Login Items</h3><p>Turns launch agents and daemons on or off, or removes them, one by one or all at once. Apple's own items are never touched.</p></div>
+        <div class="cell" id="memory"><span class="label">Speed</span><h3>Memory</h3><p>Live RAM composition, swap, pressure history and leak detection. Free Up Memory quits or reopens the apps you pick and shows how much came back.</p></div>
+        <div class="cell" id="uninstaller"><span class="label">Applications</span><h3>Uninstaller</h3><p>Removes an app with its support files, or resets it. Finds apps you haven't used in months, and leftovers of apps deleted without an uninstaller.</p></div>
+        <div class="cell" id="updater"><span class="label">Applications</span><h3>Updater</h3><p>Finds newer versions from each app's own update feed, the Mac App Store and Homebrew casks, when you ask it to check.</p></div>
+        <div class="cell" id="large"><span class="label">Files</span><h3>Large &amp; Old Files</h3><p>Big files filtered by size, age and kind, plus a review of your Downloads folder.</p></div>
+        <div class="cell" id="duplicates"><span class="label">Files</span><h3>Duplicates</h3><p>Byte-for-byte identical files. When one copy is in Downloads and another is filed elsewhere, the download is the one ticked.</p></div>
+        <div class="cell" id="storage-map"><span class="label">Files</span><h3>Storage Map</h3><p>Every folder as a bubble sized by the space it takes. Click to go deeper, tick what you don't need.</p></div>
+        <div class="cell" id="shredder"><span class="label">Files</span><h3>Shredder</h3><p>Overwrites files with random data before deleting them.</p></div>
+        <div class="cell" id="menubar"><span class="label">Everywhere</span><h3>Menu bar</h3><p>Live CPU, memory, disk, network and battery health, with Checkup and Free RAM one click away.</p></div>
+        <div class="cell" id="alerts"><span class="label">Everywhere</span><h3>Alerts</h3><p>With the window closed, it tells you when memory pressure stays high or junk passes a size you choose, with Free Up Memory, Clean Now and Review right in the notification.</p></div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="hud" style="margin-top: clamp(3rem, 6vw, 4.5rem)"><span><b>02</b> / Screenshots</span><span>Sample data · follows your light or dark theme</span></div>
+      <div class="shots">
+        <figure><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="screenshots/junk-dark.webp"><img src="screenshots/junk-light.webp" width="2504" height="1800" loading="lazy" alt="System Junk: caches, developer files, package caches, logs and Trash, grouped with sizes"></picture><figcaption>System Junk</figcaption></figure>
+        <figure><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="screenshots/privacy-dark.webp"><img src="screenshots/privacy-light.webp" width="2504" height="1800" loading="lazy" alt="Privacy: rules for unused cookies and old history, per-browser items"></picture><figcaption>Privacy</figcaption></figure>
+        <figure><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="screenshots/battery-dark.webp"><img src="screenshots/battery-light.webp" width="2504" height="1800" loading="lazy" alt="Battery: condition, maximum capacity, cycles, power draw and care tips"></picture><figcaption>Battery</figcaption></figure>
+        <figure><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="screenshots/disk-dark.webp"><img src="screenshots/disk-light.webp" width="2504" height="1800" loading="lazy" alt="Storage: SMART health, space, drive details and volumes"></picture><figcaption>Storage</figcaption></figure>
+        <figure><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="screenshots/threats-dark.webp"><img src="screenshots/threats-light.webp" width="2504" height="1800" loading="lazy" alt="Threat Check: startup items rated high, medium or low with the reason"></picture><figcaption>Threat Check</figcaption></figure>
+        <figure><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="screenshots/maintenance-dark.webp"><img src="screenshots/maintenance-light.webp" width="2504" height="1800" loading="lazy" alt="Maintenance: flush DNS, rebuild Launch Services, reset QuickLook and more"></picture><figcaption>Maintenance</figcaption></figure>
+        <figure><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="screenshots/permissions-dark.webp"><img src="screenshots/permissions-light.webp" width="2504" height="1800" loading="lazy" alt="App Permissions: switched-off permissions, unused apps and deleted apps still listed"></picture><figcaption>App Permissions</figcaption></figure>
+        <figure><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="screenshots/startup-dark.webp"><img src="screenshots/startup-light.webp" width="2504" height="1800" loading="lazy" alt="Login Items: disable, enable or remove every startup item at once"></picture><figcaption>Login Items</figcaption></figure>
+        <figure class="wide"><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="screenshots/menubar-dark.webp"><img src="screenshots/menubar-light.webp" loading="lazy" alt="Menu bar panel: CPU, memory, free disk space, network and battery"></picture><figcaption>Menu bar</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="hud" style="margin-top: clamp(3rem, 6vw, 4.5rem)"><span><b>03</b> / Safety first</span><span>Careful by default</span></div>
+      <ul class="checks">
+        <li><span><b>Nothing is removed without review.</b> Every module lists exactly what it found, and nothing goes until you press the button.</span></li>
+        <li><span><b>Recoverable by default.</b> Anything that could matter goes to the Trash. Only things apps rebuild on their own, like caches and logs, are deleted outright.</span></li>
+        <li><span><b>Careful defaults.</b> Only cookies you haven't used for a month and history older than a month are ticked. Bookmarks, device backups, Xcode archives, simulators and caches over 5 GB are listed but left unticked.</span></li>
+        <li><span><b>Never touched:</b> saved passwords, open tabs, system files, and anything protected by System Integrity Protection.</span></li>
+        <li><span><b>Honest about limits.</b> Threat Check is a heuristic audit of how Mac malware persists, not a virus-signature database. On SSDs, the Shredder can't guarantee that old copies of blocks are gone; FileVault keeps those encrypted.</span></li>
+        <li><span><b>No accounts, no telemetry.</b> Everything runs on your Mac. The only network requests are update checks you start on the Updater page.</span></li>
+      </ul>
+    </section>
+
+    <section class="container section-pad">
+      <div class="hud" style="margin-top: clamp(3rem, 6vw, 4.5rem)"><span><b>04</b> / Install</span><span>macOS 14 Sonoma or later</span></div>
+      <ul class="checks">
+        <li><span>Download the <b>.dmg</b> from the <a href="https://github.com/Open-Productivity-Apps/Maintain-My-Mac/releases/latest">latest release</a>, open it and drag Maintain My Mac into Applications.</span></li>
+        <li><span>If macOS says it can't verify the developer, open System Settings › Privacy &amp; Security, scroll down and click <b>Open Anyway</b>. You only need to do this once.</span></li>
+        <li><span><b>Full Disk Access</b> is recommended so the app can see Safari data, Mail downloads, device backups and the Trash. You can grant it during the welcome or in System Settings › Privacy &amp; Security.</span></li>
+      </ul>
+      <pre>git clone https://github.com/Open-Productivity-Apps/Maintain-My-Mac.git
+cd Maintain-My-Mac
+./build.sh release            # → build/Maintain My Mac.app</pre>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div class="hud"><span>MIT License · <a href="https://github.com/Open-Productivity-Apps/Maintain-My-Mac">Source</a> · <a href="https://github.com/Open-Productivity-Apps/Maintain-My-Mac/releases">Releases</a> · <a href="https://github.com/Open-Productivity-Apps/Maintain-My-Mac/issues">Issues</a></span><a href="../">Open Productivity Apps</a></div>
+  </footer>
+</body>
+</html>
