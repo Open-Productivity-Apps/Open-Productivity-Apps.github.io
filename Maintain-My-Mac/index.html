@@ -58,7 +58,7 @@
     </section>
 
     <section class="container">
-      <div class="hud"><span><b>01</b> / What it does</span><span>18 tools, one window</span></div>
+      <div class="hud"><span><b>01</b> / What it does</span><span>19 tools, plus themes and accessibility</span></div>
       <div class="intro">
         <h2 class="display-2">You decide what <em>gets fixed.</em></h2>
         <p class="lead">Every module lists exactly what it found, and nothing goes until you press the button.</p>
@@ -73,16 +73,19 @@
         <div class="cell" id="threats"><span class="label">Protection</span><h3>Threat Check</h3><p>Audits everything that starts automatically and the code signatures of your apps. Flags tampered or unsigned programs, scripts that download and run code, items posing as Apple, and leftovers of uninstalled apps.</p></div>
         <div class="cell" id="permissions"><span class="label">Protection</span><h3>App Permissions</h3><p>Finds privacy permissions you no longer need: switched off, held by apps you haven't opened in months, or left behind by deleted apps.</p></div>
         <div class="cell" id="maintenance"><span class="label">Speed</span><h3>Maintenance</h3><p>Flush DNS, reindex Spotlight, rebuild Launch Services, reset QuickLook, clear font caches, thin Time Machine snapshots, verify the startup disk and more. Admin tasks share one password prompt.</p></div>
-        <div class="cell" id="login"><span class="label">Speed</span><h3>Login Items</h3><p>Turns launch agents and daemons on or off, or removes them, one by one or all at once. Apple's own items are never touched.</p></div>
-        <div class="cell" id="memory"><span class="label">Speed</span><h3>Memory</h3><p>Live RAM composition, swap, pressure history and leak detection. Free Up Memory quits or reopens the apps you pick and shows how much came back.</p></div>
-        <div class="cell" id="uninstaller"><span class="label">Applications</span><h3>Uninstaller</h3><p>Removes an app with its support files, or resets it. Finds apps you haven't used in months, and leftovers of apps deleted without an uninstaller.</p></div>
-        <div class="cell" id="updater"><span class="label">Applications</span><h3>Updater</h3><p>Finds newer versions from each app's own update feed, the Mac App Store and Homebrew casks, when you ask it to check.</p></div>
-        <div class="cell" id="large"><span class="label">Files</span><h3>Large &amp; Old Files</h3><p>Big files filtered by size, age and kind, plus a review of your Downloads folder.</p></div>
+        <div class="cell" id="login"><span class="label">Speed</span><h3>Login Items</h3><p>Names the app behind each launch agent and daemon, explains what they are, and turns them on or off or removes them, one by one or all at once. Apple's own items are never touched.</p></div>
+        <div class="cell" id="memory"><span class="label">Speed</span><h3>Memory</h3><p>Live RAM composition, swap, pressure history and leak detection, with an illustrated explanation of each reading. Free Up Memory quits or reopens the apps you pick and shows how much came back.</p></div>
+        <div class="cell" id="uninstaller"><span class="label">Applications</span><h3>Uninstaller</h3><p>Removes an app with its support files, or resets it. Search, filter by company, sort by last used, name or size, and see how much of the disk each app takes. Also finds leftovers of apps deleted without an uninstaller.</p></div>
+        <div class="cell" id="updater"><span class="label">Applications</span><h3>App Updater</h3><p>Finds newer versions from each app's own update feed, the Mac App Store and Homebrew casks, when you ask it to check.</p></div>
+        <div class="cell" id="dependencies"><span class="label">Applications</span><h3>Dependencies Updater</h3><p>Outdated Homebrew formulae and casks, global npm packages and Python packages, updated when you pick them. Your projects' virtual environments are listed separately, with a warning before anything in them changes.</p></div>
+        <div class="cell" id="large"><span class="label">Files</span><h3>Large &amp; Old Files</h3><p>Big files grouped by type and filtered by size and age, plus a review of your Downloads folder.</p></div>
         <div class="cell" id="duplicates"><span class="label">Files</span><h3>Duplicates</h3><p>Byte-for-byte identical files. When one copy is in Downloads and another is filed elsewhere, the download is the one ticked.</p></div>
         <div class="cell" id="storage-map"><span class="label">Files</span><h3>Storage Map</h3><p>Every folder as a bubble sized by the space it takes. Click to go deeper, tick what you don't need.</p></div>
         <div class="cell" id="shredder"><span class="label">Files</span><h3>Shredder</h3><p>Overwrites files with random data before deleting them.</p></div>
         <div class="cell" id="menubar"><span class="label">Everywhere</span><h3>Menu bar</h3><p>Live CPU, memory, disk, network and battery health, with Checkup and Free RAM one click away.</p></div>
         <div class="cell" id="alerts"><span class="label">Everywhere</span><h3>Alerts</h3><p>With the window closed, it tells you when memory pressure stays high or junk passes a size you choose, with Free Up Memory, Clean Now and Review right in the notification.</p></div>
+        <div class="cell" id="themes"><span class="label">Settings</span><h3>Themes</h3><p>Modern, Classic and Frutiger Aero looks, each with its own choice of colour sets, in light or dark.</p></div>
+        <div class="cell" id="accessibility"><span class="label">Settings</span><h3>Accessibility</h3><p>Text size, typeface, more contrast, colour-blind correction, saturation, inverted colours, reduced motion and a visible focus ring.</p></div>
       </div>
     </section>
 
@@ -109,7 +112,7 @@
         <li><span><b>Careful defaults.</b> Only cookies you haven't used for a month and history older than a month are ticked. Bookmarks, device backups, Xcode archives, simulators and caches over 5 GB are listed but left unticked.</span></li>
         <li><span><b>Never touched:</b> saved passwords, open tabs, system files, and anything protected by System Integrity Protection.</span></li>
         <li><span><b>Honest about limits.</b> Threat Check is a heuristic audit of how Mac malware persists, not a virus-signature database. On SSDs, the Shredder can't guarantee that old copies of blocks are gone; FileVault keeps those encrypted.</span></li>
-        <li><span><b>No accounts, no telemetry.</b> Everything runs on your Mac. The only network requests are update checks you start on the Updater page.</span></li>
+        <li><span><b>No accounts, no telemetry.</b> Everything runs on your Mac. The only network requests are checks you start in App Updater or Dependencies Updater.</span></li>
       </ul>
     </section>
 
